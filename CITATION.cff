@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "The geometry of reaching a support: aerial root placement and orientation in climbing dragon fruit"
+message: "If you use this software or extracted dataset, please cite it as below."
+authors:
+  - family-names: Ahn
+    given-names: Ezekiel
+    email: ezekiel.ahn@usda.gov
+  - family-names: Meinhardt
+    given-names: Lyndel W.
+version: "4.4.0"
+date-released: "2026-12-13"
+license: MIT

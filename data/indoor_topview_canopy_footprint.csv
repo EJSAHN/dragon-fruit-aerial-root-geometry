@@ -1,0 +1,42 @@
+cohort_id,specimen_id,taxon_verified,top_stem,n_top_pan_frames,touches_fov_border,r_max_top_mm,r_p90_top_mm,canopy_hull_cm2,green_area_cm2,canopy_elongation,angular_sectors_of_12,angular_coverage_frac
+C1_RedJaina_Aug2025,C1_P01,Hylocereus polyrhizus 'Red Jaina',DSC_9290,2,0,117.75,93.03,101.64,18.3,2.571,9,0.75
+C1_RedJaina_Aug2025,C1_P02,Hylocereus polyrhizus 'Red Jaina',DSC_9293,1,1,136.44,103.58,102.35,25.62,3.371,10,0.833
+C1_RedJaina_Aug2025,C1_P03,Hylocereus polyrhizus 'Red Jaina',DSC_9295,1,1,116.92,94.41,177.13,32.74,1.201,10,0.833
+C1_RedJaina_Aug2025,C1_P04,Hylocereus polyrhizus 'Red Jaina',DSC_9298,1,0,103.39,74.79,55.67,22.34,3.951,9,0.75
+C1_RedJaina_Aug2025,C1_P05,Hylocereus polyrhizus 'Red Jaina',DSC_9300,1,1,125.05,96.48,166.74,31.12,2.021,11,0.917
+C1_RedJaina_Aug2025,C1_P06,Hylocereus polyrhizus 'Red Jaina',DSC_9303,1,1,140.29,114.74,154.0,32.14,2.572,9,0.75
+C1_RedJaina_Aug2025,C1_P07,Hylocereus polyrhizus 'Red Jaina',DSC_9305,1,1,135.76,103.46,191.93,30.73,1.485,9,0.75
+C1_RedJaina_Aug2025,C1_P08,Hylocereus polyrhizus 'Red Jaina',DSC_9307,1,0,100.37,80.67,123.86,31.08,1.993,9,0.75
+C1_RedJaina_Aug2025,C1_P09,Hylocereus polyrhizus 'Red Jaina',DSC_9309,1,1,128.39,110.83,259.85,44.36,1.519,10,0.833
+C1_RedJaina_Aug2025,C1_P10,Hylocereus polyrhizus 'Red Jaina',DSC_9311,1,0,115.37,86.59,126.1,37.06,2.89,10,0.833
+C1_RedJaina_Aug2025,C1_P11,Hylocereus polyrhizus 'Red Jaina',DSC_9313,1,1,144.71,99.38,165.69,41.67,2.285,10,0.833
+C1_RedJaina_Aug2025,C1_P12,Hylocereus polyrhizus 'Red Jaina',DSC_9315,1,1,150.63,112.55,144.27,30.46,2.877,9,0.75
+C1_RedJaina_Aug2025,C1_P13,Hylocereus polyrhizus 'Red Jaina',DSC_9317,2,1,146.87,110.73,130.5,33.95,3.309,10,0.833
+C1_RedJaina_Aug2025,C1_P14,Hylocereus polyrhizus 'Red Jaina',DSC_9320,1,1,135.56,107.58,180.12,33.52,2.039,9,0.75
+C1_RedJaina_Aug2025,C1_P15,Hylocereus polyrhizus 'Red Jaina',DSC_9322,1,1,136.85,109.75,254.69,57.42,1.863,12,1.0
+C1_RedJaina_Aug2025,C1_P16,Hylocereus polyrhizus 'Red Jaina',DSC_9324,1,1,135.96,109.72,235.67,53.2,1.606,12,1.0
+C1_RedJaina_Aug2025,C1_P17,Hylocereus polyrhizus 'Red Jaina',DSC_9326,1,1,154.65,99.01,132.96,38.97,3.821,8,0.667
+C1_RedJaina_Aug2025,C1_P18,Hylocereus polyrhizus 'Red Jaina',DSC_9329,1,1,126.48,110.08,222.02,39.36,1.684,11,0.917
+C1_RedJaina_Aug2025,C1_P19,Hylocereus polyrhizus 'Red Jaina',DSC_9331,1,1,165.64,127.35,187.79,38.4,1.949,10,0.833
+C1_RedJaina_Aug2025,C1_P20,Hylocereus polyrhizus 'Red Jaina',DSC_9333,1,1,135.63,105.8,148.03,42.17,3.201,10,0.833
+C1_RedJaina_Aug2025,C1_P21,Hylocereus polyrhizus 'Red Jaina',DSC_9335,2,1,158.95,104.87,175.6,37.74,1.964,12,1.0
+C1_RedJaina_Aug2025,C1_P22,Hylocereus polyrhizus 'Red Jaina',DSC_9338,2,1,135.06,99.7,152.5,30.95,1.475,9,0.75
+C1_RedJaina_Aug2025,C1_P23,Hylocereus polyrhizus 'Red Jaina',DSC_9341,1,1,121.89,95.48,152.68,33.91,1.761,9,0.75
+C1_RedJaina_Aug2025,C1_P24,Hylocereus polyrhizus 'Red Jaina',DSC_9343,2,1,146.31,112.43,154.67,38.04,2.836,10,0.833
+C1_RedJaina_Aug2025,C1_P25,Hylocereus polyrhizus 'Red Jaina',DSC_9346,1,0,89.31,68.49,78.99,24.07,1.29,12,1.0
+C1_RedJaina_Aug2025,C1_P26,Hylocereus polyrhizus 'Red Jaina',DSC_9348,2,0,131.28,121.39,192.85,38.6,2.111,10,0.833
+C1_RedJaina_Aug2025,C1_P27,Hylocereus polyrhizus 'Red Jaina',DSC_9351,1,1,128.67,100.58,176.58,38.71,1.508,10,0.833
+C1_RedJaina_Aug2025,C1_P28,Hylocereus polyrhizus 'Red Jaina',DSC_9353,1,1,165.66,119.3,181.34,27.53,1.4,11,0.917
+C2_RedJaina_Nov2024,C2_P01,Hylocereus polyrhizus 'Red Jaina',DSC_9358,4,1,174.6,113.04,190.91,91.61,1.855,12,1.0
+C3_RedJaina_Dec2023,C3_P01,Hylocereus polyrhizus 'Red Jaina',DSC_9367,2,1,151.02,107.59,224.59,49.69,1.796,11,0.917
+C3_RedJaina_Dec2023,C3_P02,Hylocereus polyrhizus 'Red Jaina',DSC_9370,5,1,115.41,91.75,180.26,47.25,1.316,12,1.0
+C3_RedJaina_Dec2023,C3_P03,Hylocereus polyrhizus 'Red Jaina',DSC_9377,5,1,107.96,77.49,124.14,35.91,1.521,11,0.917
+C3_RedJaina_Dec2023,C3_P04,Hylocereus polyrhizus 'Red Jaina',DSC_9383,5,1,116.82,84.0,166.34,64.32,2.181,11,0.917
+C3_RedJaina_Dec2023,C3_P05,Hylocereus polyrhizus 'Red Jaina',DSC_9390,5,1,117.57,101.15,193.27,37.73,2.232,11,0.917
+C3_RedJaina_Dec2023,C3_P06,Hylocereus polyrhizus 'Red Jaina',DSC_9397,5,1,133.23,87.06,168.4,60.48,1.975,12,1.0
+C3_RedJaina_Dec2023,C3_P07,Hylocereus polyrhizus 'Red Jaina',DSC_9404,3,1,125.25,76.99,162.73,53.84,1.428,12,1.0
+C3_RedJaina_Dec2023,C3_P08,Hylocereus polyrhizus 'Red Jaina',DSC_9409,6,1,135.55,97.34,193.43,48.31,1.919,11,0.917
+C3_RedJaina_Dec2023,C3_P09,Hylocereus polyrhizus 'Red Jaina',DSC_9417,4,1,141.59,114.46,163.48,57.11,3.178,7,0.583
+C4_Hmegalanthus_Mar2023,C4_P01,Selenicereus megalanthus,DSC_9425,18,1,154.85,127.92,240.45,52.19,1.477,7,0.583
+C4_Hmegalanthus_Mar2023,C4_P02,Selenicereus megalanthus,DSC_9445,13,1,135.11,111.69,147.5,34.58,1.599,12,1.0
+C4_Hmegalanthus_Mar2023,C4_P03,Selenicereus megalanthus,DSC_9460,16,1,211.13,189.5,174.01,44.82,1.827,4,0.333

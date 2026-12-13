@@ -1,0 +1,10 @@
+cohort,stem,plane,tick_unit_mm,px_per_mm_fft,px_per_mm_ols,um_per_px,r2,rmse_mm,n_ticks,bar_width_px
+C5_CrossCal,DSC_9611,Yellow_1mm_direct,1.0,72.336,72.639,13.77,0.99999,0.0791,42,2032.0
+C5_CrossCal,DSC_9611,Blue_1_16_inch_direct,1.5875,71.423,71.403,14.01,0.999982,0.116,55,
+C2_Nov2024,DSC_9356,PotRim_Sharp_RightBar_1mm,1.0,37.664,37.537,26.64,0.999958,0.106,16,848.0
+C2_Nov2024,DSC_9356,Table_Blurry_LeftBar_widthcal,,,35.589,28.1,,,0,804.0
+C3_Dec2023,DSC_9365,PotRim_LeftBar_1mm,1.0,42.528,42.399,23.59,0.999976,0.0688,17,948.0
+C3_Dec2023,DSC_9365,Table_RightBar_widthcal,,,35.589,28.1,,,0,804.0
+C4_Hmeg_Mar2023,DSC_9424,Table_VertBar_1mm,1.0,35.656,35.753,27.97,0.999976,0.0642,14,844.0
+C4_Hmeg_Mar2023,DSC_9424,PotRim_HorizBar_widthcal,,,42.848,23.34,,,0,968.0
+C1_Aug2025,DSC_9288,Table_VertBar_widthcal,,,35.766,27.96,,,0,808.0

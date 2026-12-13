@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+results/
+local_plots/
+local_measurements/
+local_plates/
+.DS_Store
+Thumbs.db
