@@ -7,6 +7,6 @@ authors:
     email: ezekiel.ahn@usda.gov
   - family-names: Meinhardt
     given-names: Lyndel W.
-version: "4.4.0"
+version: "1.0.0"
 date-released: "2026-12-13"
 license: MIT
